@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping List</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./Styles/index.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- SHOPPING LIST -->
+        <div class="shopingL">
+            <header>
+                <img src="./Images/ico_List.JPG" alt="Imagen de lista">
+                <h1>Shopping List</h1>
+            </header>
+
+            <form>
+                <input id="inputItem" type="text" placeholder="Enter Item">
+                <button id="addItem">+ Add Item</button>
+            </form>
+        </div>
+
+        <!-- FILTER & ITEMS -->
+        <div class="filterI">
+
+            <input type="text" id="item" placeholder="Filter Items">
+
+            <ul class="items"></ul>
+
+            <button id="clearAll">Clear All</button>
+        </div>
+
+    </div>
+
+    <script src="./Scripts/index.js"></script>
+</body>
+</html>

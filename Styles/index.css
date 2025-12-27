@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* CONTENEDOR */
+.container {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+header img {
+    width: 40px;
+    height: 40px;
+}
+
+header h1 {
+    font-weight: 300;
+    margin-left: 10px;
+}
+
+/* FORM */
+.shopingL form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#inputItem {
+    font-size: 18px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+#addItem {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#addItem:hover {
+    background-color: #444;
+}
+
+/* FILTER */
+.filterI {
+    margin-top: 20px;
+}
+
+#item {
+    width: 100%;
+    font-size: 18px;
+    padding: 10px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    background: transparent;
+    outline: none;
+}
+
+/* ITEMS */
+.items {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+.items li {
+    width: 45%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px 15px;
+    margin: 0 5px 20px;
+    font-weight: 700;
+}
+
+.items .delete {
+    background: none;
+    border: none;
+    color: red;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* CLEAR */
+#clearAll {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#clearAll:hover {
+    background-color: #f1f1f1;
+}
+
+/* EDIT MODE */
+.edit-mode {
+    color: #ccc;
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+    .items li {
+        width: 100%;
+    }
+}
